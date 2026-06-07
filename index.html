@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PT PRIANGAN NET</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    max-width:1200px;
+    margin:auto;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.price{
+    font-size:28px;
+    color:#0d6efd;
+    margin:15px 0;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h2>PT PRIANGAN NET</h2>
+
+<ul>
+<li><a href="#tentang">Tentang</a></li>
+<li><a href="#paket">Paket</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Internet Cepat & Stabil</h1>
+<p>Layanan Internet Fiber Optik untuk Rumah dan Usaha</p>
+
+<a class="btn" href="https://wa.me/+62 857-2358-4186">
+Daftar Sekarang
+</a>
+</section>
+
+<section id="tentang" class="container">
+<h2 class="section-title">Tentang Kami</h2>
+
+<p style="text-align:center;">
+PT PRIANGAN NET adalah penyedia layanan internet berbasis fiber optik
+yang melayani kebutuhan internet rumah, UMKM, sekolah dan perkantoran.
+</p>
+</section>
+
+<section id="paket" class="container">
+<h2 class="section-title">Paket Internet</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Basic</h3>
+<div class="price">10 Mbps</div>
+<p>Rp115.000 / Bulan</p>
+</div>
+
+<div class="card">
+<h3>Family</h3>
+<div class="price">20 Mbps</div>
+<p>Rp169.000 / Bulan</p>
+</div>
+
+<div class="card">
+<h3>Premium</h3>
+<div class="price">30 Mbps</div>
+<p>Hubungi Admin</p>
+</div>
+
+</div>
+</section>
+
+<section class="container">
+<h2 class="section-title">Keunggulan Kami</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Fiber Optik</h3>
+<p>Koneksi cepat dan stabil.</p>
+</div>
+
+<div class="card">
+<h3>Support Cepat</h3>
+<p>Teknisi siap membantu.</p>
+</div>
+
+<div class="card">
+<h3>Harga Terjangkau</h3>
+<p>Paket sesuai kebutuhan.</p>
+</div>
+
+</div>
+</section>
+
+<section id="kontak" class="container">
+<h2 class="section-title">Kontak Kami</h2>
+
+<p><b>Alamat:</b><br>
+RT 001 RW 002 Desa Pagersari,<br>
+Kec. Pagerageung, Kab. Tasikmalaya
+</p>
+
+<br>
+
+<p><b>WhatsApp:</b> +62 857-2358-4186</p>
+<p><b>Email:</b> info@priangannet.com</p>
+
+<br>
+
+<a class="btn" href="https://wa.me/+62 857-2358-4186">
+Hubungi via WhatsApp
+</a>
+
+</section>
+
+<footer>
+<p>© 2026 PT PRIANGAN NET - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
